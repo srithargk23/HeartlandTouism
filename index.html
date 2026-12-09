@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Heartland Tourism creates elevated adventures, curated escapes, and seamless reservations for discerning travelers."
+    />
+    <title>Heartland Tourism | Luxury Travel Experiences</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a href="index.html" class="brand" aria-label="Heartland Tourism home">
+          <span class="brand-mark">H</span>
+          <span>Heartland</span>
+        </a>
+
+        <nav class="site-nav" aria-label="Main menu">
+          <a href="index.html">Home</a>
+          <a href="destinations.html">Destinations</a>
+          <a href="packages.html">Packages</a>
+          <a href="booking.html">Booking</a>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+
+        <div class="nav-actions">
+          <a class="text-link" href="booking.html">Plan a trip</a>
+          <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero section-spacing">
+        <div class="container hero-grid">
+          <div class="hero-copy reveal">
+            <p class="eyebrow">Curated journeys, elevated living</p>
+            <h1>Travel beautifully. Experience more.</h1>
+            <p class="lead">
+              Discover extraordinary destinations with tailored itineraries, insider access,
+              and a seamless travel experience designed around your pace and preferences.
+            </p>
+
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="booking.html">Reserve now</a>
+              <a class="btn btn-secondary" href="destinations.html">Explore destinations</a>
+            </div>
+
+            <ul class="hero-stats" aria-label="Travel statistics">
+              <li><strong>120+</strong><span>Signature itineraries</span></li>
+              <li><strong>18k</strong><span>Happy travelers</span></li>
+              <li><strong>4.9/5</strong><span>Guest satisfaction</span></li>
+            </ul>
+          </div>
+
+          <div class="hero-media reveal">
+            <div class="floating-card card-one">
+              <span>Featured escape</span>
+              <strong>Kashmir</strong>
+            </div>
+            <div class="floating-card card-two">
+              <span>From</span>
+              <strong>₹45,000</strong>
+            </div>
+            <img
+              src="https://images.unsplash.com/photo-1589553416260-f586c8f1514f?auto=format&fit=crop&w=1100&q=80"
+              alt="Scenic Kashmir mountains and lake"
+            />
+          </div>
+        </div>
+      </section>
+
+      <section class="search-strip reveal">
+        <div class="container search-panel">
+          <div class="field">
+            <label>Destination</label>
+            <input type="text" value="Goa, India" aria-label="Destination" />
+          </div>
+          <div class="field">
+            <label>Departure</label>
+            <input type="text" value="16 Aug 2026" aria-label="Departure date" />
+          </div>
+          <div class="field">
+            <label>Travelers</label>
+            <input type="text" value="2 Adults" aria-label="Travelers" />
+          </div>
+          <a class="btn btn-primary search-btn" href="booking.html">Search trips</a>
+        </div>
+      </section>
+
+      <section class="featured-destinations section-spacing reveal" id="destinations">
+        <div class="container">
+          <div class="section-heading split">
+            <div>
+              <p class="eyebrow">Top destinations</p>
+              <h2>Dream places, expertly curated.</h2>
+            </div>
+            <a class="text-link" href="destinations.html">View all destinations</a>
+          </div>
+
+          <div class="destination-grid">
+            <article class="destination-card tall">
+              <img src="https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?auto=format&fit=crop&w=1000&q=80" alt="Goa beach" />
+              <div class="destination-overlay">
+                <span class="tag">Coastal escape</span>
+                <h3>Goa</h3>
+                <p>India</p>
+              </div>
+            </article>
+
+            <article class="destination-card">
+              <img src="https://images.unsplash.com/photo-1599661046827-dacde6976549?auto=format&fit=crop&w=1000&q=80" alt="Jaipur palace" />
+              <div class="destination-overlay">
+                <span class="tag">Cultural stay</span>
+                <h3>Jaipur</h3>
+                <p>Rajasthan, India</p>
+              </div>
+            </article>
+
+            <article class="destination-card">
+              <img src="https://images.unsplash.com/photo-1602216056096-3b40cc0c3ee4?auto=format&fit=crop&w=1000&q=80" alt="Kerala backwaters" />
+              <div class="destination-overlay">
+                <span class="tag">Nature retreat</span>
+                <h3>Kerala</h3>
+                <p>India</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="services section-spacing reveal">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">Why Heartland</p>
+            <h2>Thoughtful service. Memorable moments.</h2>
+          </div>
+
+          <div class="feature-grid">
+            <article class="feature-card">
+              <div class="icon">✦</div>
+              <h3>Tailored itineraries</h3>
+              <p>Every trip is shaped around your style, pace, and dream experiences.</p>
+            </article>
+            <article class="feature-card">
+              <div class="icon">✓</div>
+              <h3>Seamless planning</h3>
+              <p>Flights, hotels, transfers, and experiences are coordinated from start to finish.</p>
+            </article>
+            <article class="feature-card">
+              <div class="icon">☼</div>
+              <h3>Local expertise</h3>
+              <p>We uncover hidden gems and deliver experiences beyond the obvious itinerary.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="packages section-spacing reveal" id="packages">
+        <div class="container">
+          <div class="section-heading split">
+            <div>
+              <p class="eyebrow">Popular packages</p>
+              <h2>Perfect escapes for every traveler.</h2>
+            </div>
+            <a class="text-link" href="packages.html">See all packages</a>
+          </div>
+
+          <div class="package-grid">
+            <article class="package-card">
+              <div class="package-image">
+                <img src="https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?auto=format&fit=crop&w=1000&q=80" alt="Goa beach view" />
+                <span class="tag">5 days</span>
+              </div>
+              <div class="package-body">
+                <div class="meta-row">
+                  <h3>Goa Coastal Retreat</h3>
+                  <span>₹32,000</span>
+                </div>
+                <p>Sunlit beaches, waterfall adventures, curated dining, and luxurious resort stays.</p>
+                <ul>
+                  <li>Flights included</li>
+                  <li>Private transfers</li>
+                  <li>Beachfront resort</li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="package-card highlight">
+              <div class="package-image">
+                <img src="https://images.unsplash.com/photo-1589553416260-f586c8f1514f?auto=format&fit=crop&w=1000&q=80" alt="Kashmir mountain lake" />
+                <span class="tag">7 days</span>
+              </div>
+              <div class="package-body">
+                <div class="meta-row">
+                  <h3>Kashmir Serenity</h3>
+                  <span>₹45,000</span>
+                </div>
+                <p>Mountain resorts, valley walks, scenic transfers, and quiet luxury at every stop.</p>
+                <ul>
+                  <li>Luxury houseboat or resort</li>
+                  <li>Local mountain guide</li>
+                  <li>Private sightseeing</li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="package-card">
+              <div class="package-image">
+                <img src="https://images.unsplash.com/photo-1599661046827-dacde6976549?auto=format&fit=crop&w=1000&q=80" alt="Jaipur city palace" />
+                <span class="tag">4 days</span>
+              </div>
+              <div class="package-body">
+                <div class="meta-row">
+                  <h3>Royal Jaipur</h3>
+                  <span>₹38,500</span>
+                </div>
+                <p>Elegant heritage hotels, palace visits, boutique dining, and guided royal landmark access.</p>
+                <ul>
+                  <li>Heritage hotel stay</li>
+                  <li>Jaipur city guide</li>
+                  <li>Private palace tour</li>
+                </ul>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="testimonials section-spacing reveal">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">Traveler stories</p>
+            <h2>It feels like a story you never want to end.</h2>
+          </div>
+
+          <div class="testimonial-grid">
+            <article class="testimonial">
+              <p>
+                “Every detail was handled beautifully. We felt welcomed, guided, and genuinely cared for from the moment we arrived.”
+              </p>
+              <div class="person">
+                <strong>Emma & Daniel</strong>
+                <span>Goa coastal escape</span>
+              </div>
+            </article>
+
+            <article class="testimonial">
+              <p>
+                “The team built an itinerary that felt personal and luxurious. It was the easiest, most joyful trip we’ve ever taken.”
+              </p>
+              <div class="person">
+                <strong>Meera S.</strong>
+                <span>Kerala backwaters</span>
+              </div>
+            </article>
+
+            <article class="testimonial">
+              <p>
+                “Our family vacation struck the perfect balance between relaxation and adventure. We cannot wait to book again.”
+              </p>
+              <div class="person">
+                <strong>Jonathan P.</strong>
+                <span>Kashmir family tour</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="cta-band reveal">
+        <div class="container cta-box">
+          <div>
+            <p class="eyebrow">Start your next chapter</p>
+            <h2>Let’s design a trip that feels uniquely yours.</h2>
+          </div>
+          <a class="btn btn-primary" href="booking.html">Start planning</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer" id="contact">
+      <div class="container footer-grid">
+        <div>
+          <a href="index.html" class="brand footer-brand">
+            <span class="brand-mark">H</span>
+            <span>Heartland</span>
+          </a>
+          <p>Luxury travel experiences for explorers, couples, families, and dreamers.</p>
+        </div>
+
+        <div>
+          <h3>Explore</h3>
+          <ul>
+            <li><a href="destinations.html">Destinations</a></li>
+            <li><a href="packages.html">Packages</a></li>
+            <li><a href="booking.html">Booking</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3>Contact</h3>
+          <ul>
+            <li><a href="tel:+15550182">+1 (555) 0182</a></li>
+            <li><a href="mailto:hello@heartlandtourism.com">hello@heartlandtourism.com</a></li>
+            <li>24/7 travel support</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="container footer-bottom">
+        <span>© <span id="year"></span> Heartland Tourism</span>
+        <span>Crafted for unforgettable journeys</span>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
